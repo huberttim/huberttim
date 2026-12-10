@@ -63,7 +63,7 @@ A mobile personal-safety app with real-time GPS tracking, emergency alerts and l
 ## GitHub Stats
 
 <p align="center">
-  <img src="github-metrics.svg" alt="GitHub metrics" width="100%" />
+  <img src="github-metrics.svg" alt="GitHub metrics" width="75%" />
 </p>
 
 ---
