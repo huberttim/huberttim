@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:203a43,100:2c5364&height=180&section=header&text=TIM+OSMOND&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software+Developer+%7C+Data%2C+Geospatial+%26+Mobile&descAlignY=58&descColor=67e8f9&animation=fadeIn" alt="Tim Osmond - Software Developer" />
+  <img src="assets/header.svg" alt="Tim Osmond - Software Developer" width="100%" />
 </p>
 
 # Hi there, I'm Tim Osmond 👋
@@ -60,20 +60,6 @@ A mobile personal-safety app with real-time GPS tracking, emergency alerts and l
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=huberttim&show_icons=true&hide_border=true&bg_color=0f0c29&title_color=67e8f9&icon_color=67e8f9&text_color=ffffff" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=huberttim&layout=compact&hide_border=true&bg_color=0f0c29&title_color=67e8f9&text_color=ffffff" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=huberttim&bg_color=0f0c29&color=67e8f9&line=2c5364&point=67e8f9&area=true&hide_border=true" alt="Contribution Graph" />
-</p>
-
----
-
 ## Connect With Me
 
 - 💼 **LinkedIn:** [linkedin.com/in/tim-osmond-578409245](https://www.linkedin.com/in/tim-osmond-578409245)
@@ -81,5 +67,5 @@ A mobile personal-safety app with real-time GPS tracking, emergency alerts and l
 - 📍 **Based in:** Nairobi, Kenya
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f0c29&height=100&section=footer" alt="" />
+  <img src="assets/footer.svg" alt="" width="100%" />
 </p>
