@@ -60,6 +60,14 @@ A mobile personal-safety app with real-time GPS tracking, emergency alerts and l
 
 ---
 
+## GitHub Stats
+
+<p align="center">
+  <img src="github-metrics.svg" alt="GitHub metrics" width="100%" />
+</p>
+
+---
+
 ## Connect With Me
 
 - 💼 **LinkedIn:** [linkedin.com/in/tim-osmond-578409245](https://www.linkedin.com/in/tim-osmond-578409245)
